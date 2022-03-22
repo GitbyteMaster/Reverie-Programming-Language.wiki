@@ -134,7 +134,7 @@ Statment Conditions:
 |`==`|Checks if first argument is equal to second.|`[str/int/var]==[str/int/var]`|"hello"=="hello"|
 |`!=`|Checks if first argument _isn't_ equal to second.|`[str/int/var]!=[str/int/var]`|"hello"!="goodbye"|
 |`in`|Checks if first argument is in second.|`[str/int/var]in[str/int/var]`|"hello"in"hello world!"|
-|`!I`|Checks if first argument _isn't_ in second.|`[str/int/var]!i[str/int/var]`|"hello"!i"hello world!"|
+|`!i`|Checks if first argument _isn't_ in second.|`[str/int/var]!i[str/int/var]`|"hello"!i"hello world!"|
 ---
 > 3.2: Do If Last Condition Wasn't True
 
