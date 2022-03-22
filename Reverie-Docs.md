@@ -53,6 +53,7 @@ var [(str)/(int)] [*] = ([str/int/var])
 
 Example:
 ```
+#Variables are announced in other functions like '<*>'
 var str variable = ("hello world!")
 ```
 ---
@@ -102,3 +103,11 @@ Example:
 ```
 file.open("/Users/*/Desktop/Reverie-Lang/test.rev")
 ```
+---
+# Datatypes
+
+|Datatype|Definition|Format|Example|
+|----------|----------|---------|--------|
+|`str`|Basic Text|`"[text]"`|`"text"`|
+|`int`|Basic Whole/Negative Numbers|`0[Number]`|`0123`|
+|`var [str]`|Announces Value, Relies on Str/Int|`<[Name]>`|`<variable>`|
