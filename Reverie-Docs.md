@@ -104,10 +104,52 @@ Example:
 file.open("/Users/*/Desktop/Reverie-Lang/test.rev")
 ```
 ---
-# Datatypes
+# 2: Datatypes
 
 |Datatype|Definition|Format|Example|
 |----------|----------|---------|--------|
 |`str`|Basic Text|`"[text]"`|`"text"`|
 |`int`|Basic Whole/Negative Numbers|`0[Number]`|`0123`|
 |`var [str]`|Announces Value, Relies on Str/Int|`<[Name]>`|`<variable>`|
+---
+# 3: Controls
+> 3.1: Do By Condition
+
+Version: `0.0.5.5`
+
+Syntax:
+```
+if([condition]){
+```
+Example:
+```
+if("a"!="b"){
+system.write("Sigh.. my theory was wrong..")
+}
+```
+Statment Conditions:
+
+|Condition|Definition|Format|Example|
+|---|---|---|---|
+|`==`|Checks if first argument is equal to second.|`[str/int/var]==[str/int/var]`|"hello"=="hello"|
+|`!=`|Checks if first argument _isn't_ equal to second.|`[str/int/var]!=[str/int/var]|"hello"!="goodbye"|
+|`in'|Checks if first argument is in second.|`[str/int/var]in[str/int/var]|"hello"in"hello world!"|
+|`!i'|Checks if first argument _isn't_ in second.|`[str/int/var]!i[str/int/var]|"hello"!i"hello world!"|
+---
+> 3.2: Do If Last Condition Wasn't True
+
+Version: `0.0.5.4`
+
+Syntax:
+```
+}else{
+```
+Example:
+```
+if("hello"in"hello world!"){
+system.write("hello world!")
+}else{
+system.write("goodbye!")
+}
+```
+---
