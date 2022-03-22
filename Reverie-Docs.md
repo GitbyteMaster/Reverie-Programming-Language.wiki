@@ -62,7 +62,7 @@ Version: `0.0.6.1`
 
 Syntax:
 ```
-([)[int/var][(+)/(-)/(x)][int/var](])
+[([)][int/var][(+)/(-)/(x)][int/var][(])]
 ```
 Example:
 ```
