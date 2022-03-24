@@ -68,7 +68,7 @@ Syntax:
 Example:
 ```
 [5x5]
-[<*>+5] #The operation's value is stored in a variable called '*', so these lines are actually '(5*5)+5
+[<*>+5] #The operation's value is stored in a variable called '*', so these lines are actually '(5*5)+5'
 ```
 ---
 > 1.7: Read File Content (As Str)
@@ -102,6 +102,36 @@ file.open([*])
 Example:
 ```
 file.open("/Users/*/Desktop/Reverie-Lang/test.rev")
+```
+---
+> 1.9: Write in File
+
+Version: `0.0.9`
+
+Syntax:
+```
+file.addln([str/int/var],[*])
+```
+`*` = File Path
+
+WARNING: This function is still in development and may overwrite file data.
+
+Example:
+```
+file.addln("Hello from Reverie!","/Users/Reverie/Desktop/Reverie-Lang")
+```
+---
+> 1.10: Return Indexed Character From Argument
+
+Version: `0.1`
+
+Syntax:
+```
+[([)][int]of[str/int/var][(])]
+```
+Example:
+```
+[2of"happy"]
 ```
 ---
 # 2: Datatypes
