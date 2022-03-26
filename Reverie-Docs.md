@@ -134,6 +134,22 @@ Example:
 [2of"happy"]
 ```
 ---
+> 1.11: Create/Set Arrays
+
+Version: `0.1.1`
+
+Syntax:
+```
+arr {[str/int/var(s)];} = [*]
+```
+`*` = Array Name
+NOTE: Items are separate with commas (`,`)
+
+Example:
+```
+arr {"a","b","c";} = abc
+```
+---
 # 2: Datatypes
 
 |Datatype|Definition|Format|Example|
