@@ -150,6 +150,22 @@ Example:
 arr {"a","b","c";} = abc
 ```
 ---
+> 1.12: Join Values
+
+Version: `0.1.2`
+
+Syntax:
+```
+add([str/int/var],[*])
+```
+`*` = Existing Variable
+
+Example:
+```
+var str hello = ("hello ")
+add("world!",<hello>)
+```
+---
 # 2: Datatypes
 
 |Datatype|Definition|Format|Example|
